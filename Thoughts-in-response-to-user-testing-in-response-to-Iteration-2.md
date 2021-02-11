@@ -32,7 +32,7 @@ Having looked at the current prototype there is only a 'desktop' view. This reco
 
 ## Relevance to time period
 
-The recommendation that 
+There is a recommendation that:
 
 > “the results within a time period or category must be relevant. Only include results that fall within the time period and ensure that any record metadata that is shown within the results-set aligns with the time period”. 
 
