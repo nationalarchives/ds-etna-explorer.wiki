@@ -1,4 +1,4 @@
-These are some thoughts I've had having seen the [User Testing Report](https://github.com/nationalarchives/ds-etna-explorer/blob/main/user_research/iteration_two_user_testing_report.pdf) circulated yesterday. It begins with some questions about the extent to which our data can support some of these recommendations and goes on to pose some questions about the overall direction of Explorer. 
+These are some thoughts in response to the [User Testing Report](https://github.com/nationalarchives/ds-etna-explorer/blob/main/user_research/iteration_two_user_testing_report.pdf) circulated yesterday. It begins with some questions about the extent to which our data can support some of these recommendations and goes on to pose some questions about the overall direction of Explorer. 
 
 ## Additional entry points 
 
