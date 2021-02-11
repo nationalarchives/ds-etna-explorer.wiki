@@ -36,7 +36,7 @@ There is a recommendation that:
 
 > “the results within a time period or category must be relevant. Only include results that fall within the time period and ensure that any record metadata that is shown within the results-set aligns with the time period”. 
 
-My understanding - which might be wrong - is that many archival items can inherit their start and end dates from higher up in the archival hierarchy. This sometimes leads to items spanning a broad time period and therefore appearing to be in the wrong place (and potentially spanning multiple time periods). I’d like to understand if the data will allow us to meet this recommendation.
+My understanding - which might be wrong - is that many archival items can inherit their start and end dates from higher up in the archival hierarchy. This sometimes leads to items spanning a broad period and therefore appearing to be in the wrong place (and potentially spanning multiple time periods). I’d like to understand if the data will allow us to meet this recommendation.
 
 ## User friendly record titles
 
