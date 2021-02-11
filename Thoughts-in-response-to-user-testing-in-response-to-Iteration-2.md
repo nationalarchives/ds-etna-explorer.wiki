@@ -48,10 +48,10 @@ This recommendation touches on what might be a fundamental issue with the curren
 
 # The broad direction of Explorer in light of these recommendations
 
-Given the questions raised by the recommendations and the needs of the target audience for Explorer (i.e. people who are not expert in archives), I wonder if the focus on providing a quick route to the catalogue descriptions of items in the catalogue is best. 
+Given the questions raised by the recommendations and the needs of the target audience for Explorer (i.e. people who are not expert in archives), I wonder if the current focus on providing an easy route to the catalogue descriptions of items in the catalogue is best. 
 
-For example, might it be better for users if Explorer perhaps: 
+Might it be better for users if Explorer perhaps: 
 
-* Presented a more curated experience which makes use interpretive content to lead users into key items in the collection. This might make use of theme approach we have used in exhibitions before (see https://www.nationalarchives.gov.uk/museum/ as an example) 
-* Focussed on providing entry points to collections (rather than items) within the archive. For example: rather than the journey being ‘home page’ to ‘time period’ (or category of some kind) to ‘key items’, might it be better for the journey to be ‘home page’ to ‘time period’ (or category of some kind) to interpretive content about a relevant ‘key collection’ and only then to the key items themselves.
+* Presented a more curated experience which makes use of interpretive content to lead users into key items in the collection. This might make use of theme approach we have used in exhibitions before (see https://www.nationalarchives.gov.uk/museum/ as an example) 
+* Focussed on providing entry points to collections (rather than items) within the archive. For example: rather than the journey being ‘home page’ to ‘time period’ (or category of some kind) to ‘key items’, might a better journey be ‘home page’ to ‘time period’ (or category of some kind) to interpretive content about a relevant ‘key collection’ and only then to the key items themselves.
 
