@@ -44,7 +44,7 @@ There is a strong recommendation about record titles:
 
 > “Users will be unable to explore the archives unless we provide clear, concise and descriptive record titles. As long as titles are hard to understand and contain catalogue references, the archives will be perceived as for internal and expert use.”. 
 
-This recommendation touches on what might be a fundamental issue with the current direction of Explorer. A lot of the information about a given item in the catalogue lies ‘in the paths’ - in the archival description at each level - not just at the leaves. It might therefore be that the record title has been crafted to reflect this (and avoid redundancy). For this reason it is sometimes the case that a record title might seem meaningless unless viewed in the context if its place in the hierarchy. I'm not sure that there a way to fix this that doesn’t involve manually creating every human readable record title we need. But others will be better placed to speak about this.
+This recommendation touches on what might be a fundamental issue with the current direction of Explorer. A lot of the information about a given item in the catalogue lies ‘in the paths’ - in the archival description at each level - not just at the leaves. If a record title has been crafted to reflect this (and avoid redundancy) it might be the case that a record title seems meaningless unless viewed in the context if its place in the hierarchy. I'm not sure that there a way to fix this that doesn’t involve manually creating every human readable record title we need. But others will be better placed to speak about this.
 
 # The broad direction of Explorer in light of these recommendations
 
