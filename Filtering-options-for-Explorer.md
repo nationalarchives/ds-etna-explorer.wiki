@@ -20,7 +20,7 @@ This recommendation is based on assumptions that:
  
 ## Questions
 
-Some questions have been captured below relating to filtering options (these are also available in [PDF](https://github.com/nationalarchives/ds-etna-explorer/blob/main/filtering/filter_options.pdf) and [draw.io](https://github.com/nationalarchives/ds-etna-explorer/blob/main/filtering/filter_options.drawio) format
+Some questions have been captured below relating to filtering options (these are also available in [PDF](https://github.com/nationalarchives/ds-etna-explorer/blob/main/filtering/filter_options.pdf) and [draw.io](https://github.com/nationalarchives/ds-etna-explorer/blob/main/filtering/filter_options.drawio) format). We'll need to answer these questions before evaluating different filtering options.  
 
 ![Filtering options](https://github.com/nationalarchives/ds-etna-explorer/raw/main/filtering/filter_options.png)
 
